@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "allowJs": false,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@wizzle/ui": ["packages/ui/src/index.ts"],
+      "@wizzle/config": ["packages/config/index.ts"],
+      "@wizzle/database": ["packages/database/src/index.ts"],
+      "@wizzle/syllabus": ["packages/syllabus/src/index.ts"],
+      "@wizzle/ai": ["packages/ai/src/index.ts"],
+      "@wizzle/utils": ["packages/utils/src/index.ts"]
+    }
+  }
+}
+

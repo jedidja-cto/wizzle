@@ -1,0 +1,38 @@
+{
+  "name": "@wizzle/mobile",
+  "private": true,
+  "version": "0.0.0",
+  "main": "expo-router/entry",
+  "scripts": {
+    "dev": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "build": "expo export --platform web",
+    "lint": "tsc --project tsconfig.json --noEmit",
+    "typecheck": "tsc --project tsconfig.json --noEmit",
+    "clean": "powershell -NoProfile -Command \"if (Test-Path .expo) { Remove-Item -Recurse -Force .expo }; if (Test-Path dist) { Remove-Item -Recurse -Force dist }\""
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^14.1.0",
+    "@wizzle/ai": "workspace:*",
+    "@wizzle/config": "workspace:*",
+    "@wizzle/database": "workspace:*",
+    "@wizzle/ui": "workspace:*",
+    "@wizzle/utils": "workspace:*",
+    "expo": "^53.0.9",
+    "expo-constants": "^17.1.4",
+    "expo-router": "^4.0.17",
+    "expo-status-bar": "^2.2.3",
+    "react": "^19.0.0",
+    "react-native": "^0.79.2",
+    "react-native-safe-area-context": "^5.4.0",
+    "react-native-screens": "^4.11.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.10",
+    "@types/react": "^19.1.2",
+    "typescript": "^5.8.3"
+  }
+}
+

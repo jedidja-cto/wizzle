@@ -1,0 +1,12 @@
+curriculum: NSSCO
+levels:
+  - AS
+  - A2
+subjects:
+  - code: ENG
+    name: English
+  - code: MAT
+    name: Mathematics
+  - code: PHY
+    name: Physics
+

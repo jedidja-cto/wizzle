@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Wizzle",
+    "slug": "wizzle",
+    "scheme": "wizzle",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f7f4ec"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
+
